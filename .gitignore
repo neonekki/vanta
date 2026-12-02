@@ -1,0 +1,21 @@
+# Build output
+bin/
+obj/
+dist/
+*.user
+*.suo
+
+# IDE
+.vs/
+.idea/
+*.code-workspace
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Vanta data
+%LOCALAPPDATA%Vanta/
+
+# Publish
+publish/
